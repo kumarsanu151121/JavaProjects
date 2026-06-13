@@ -28,4 +28,4 @@ jobs:
     - name: Run Java program
       run: |
         cd JavaProject
-        java -cp bin com.example.HelloJava
+        java -cp bin com.test.HelloJava
