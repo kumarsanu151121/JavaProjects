@@ -22,6 +22,7 @@ jobs:
     - name: Compile Java files
       run: |
         cd JavaProject
+        shopt -s globstar
         javac -d bin src/**/*.java
     
     - name: Run Java program
